@@ -1,0 +1,11 @@
+streamlit==1.32.0
+langchain==0.1.12
+llama-index==0.10.18
+faiss-cpu==1.8.0
+sentence-transformers==2.5.1
+# openai-whisper==20231117
+pymupdf==1.23.26
+python-docx==1.1.0
+pillow==10.2.0
+llama-cpp-python==0.2.56
+numpy==1.26.4
